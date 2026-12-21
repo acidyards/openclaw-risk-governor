@@ -1,5 +1,7 @@
 # openclaw-risk-governor
 
+[Русская версия](README.ru.md)
+
 **Daily and weekly loss limits and a strategy kill switch for automated or paper trading and betting agents, enforced by code rather than by the model.**
 
 | Stop | Triggers | Clears |
