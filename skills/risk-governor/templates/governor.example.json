@@ -1,0 +1,33 @@
+{
+  "stateDir": "../state/risk-governor",
+  "timezone": "Europe/Moscow",
+  "currency": "RUB",
+  "ledger": {
+    "dir": "../state/trades",
+    "fields": {
+      "status": "status",
+      "profit": "financials.profit",
+      "stake": "financials.stake",
+      "createdAt": "created_at",
+      "resolvedAt": "resolved_at",
+      "odds": "entry.odds",
+      "shadowTags": "shadow_tags"
+    },
+    "terminalStatuses": ["WIN", "LOSS"],
+    "winStatus": "WIN",
+    "lossStatus": "LOSS"
+  },
+  "limits": {
+    "dayLoss": -140,
+    "dayConsecutiveLosses": 2,
+    "weekLoss": -350,
+    "killWindow": 30,
+    "killRoi": -0.10,
+    "killHitMarginPp": 5
+  },
+  "notify": {
+    "channel": "telegram",
+    "target": "-1001234567890",
+    "outbox": "../state/outbox"
+  }
+}
